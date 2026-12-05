@@ -7,6 +7,7 @@ on your own Colab account, so there is nothing to install on your computer.
 |---|---|---|
 | [KNN Algorithm: Canteen Mein Engineer Ya MBA?](https://codechopal.com/blogs/knn-algorithm-explained-hindi) | `knn-algorithm-explained-hindi/knn-canteen.ipynb` | [Open in Colab](https://colab.research.google.com/github/CodersKiChopal/blog-notebooks/blob/main/knn-algorithm-explained-hindi/knn-canteen.ipynb) |
 | [What Is RAG: A Hostel Chatbot and an Open-Book Exam](https://codechopal.com/blogs/rag-retrieval-augmented-generation/en) | `rag-retrieval-augmented-generation/rag-hostel.ipynb` | [Open in Colab](https://colab.research.google.com/github/CodersKiChopal/blog-notebooks/blob/main/rag-retrieval-augmented-generation/rag-hostel.ipynb) |
+| [How a Machine Learning Model Is Built: 10 Steps Through a Tiffin Service](https://codechopal.com/blogs/machine-learning-lifecycle-steps/en) | `machine-learning-lifecycle-steps/tiffin-ml-steps.ipynb` | [Open in Colab](https://colab.research.google.com/github/CodersKiChopal/blog-notebooks/blob/main/machine-learning-lifecycle-steps/tiffin-ml-steps.ipynb) |
 
 ## How to run
 
